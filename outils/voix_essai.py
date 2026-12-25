@@ -16,13 +16,13 @@ TEXTS = {
 }
 NAMES = {'en': 'Anglais', 'fr': 'Français', 'es': 'Espagnol', 'it': 'Italien', 'de': 'Allemand', 'pt': 'Portugais'}
 KOKORO = {
-    'en': ('a', ['af_heart', 'am_michael']),
+    'en': ('a', ['af_heart', 'af_bella', 'am_michael']),
     'fr': ('f', ['ff_siwis']),
     'es': ('e', ['ef_dora', 'em_alex']),
     'it': ('i', ['if_sara', 'im_nicola']),
     'pt': ('p', ['pf_dora', 'pm_alex']),
 }
-PIPER = {'de': ['de_DE-thorsten-high'], 'fr': ['fr_FR-tom-medium'], 'pt': ['pt_PT-tugão-medium']}
+PIPER = {'de': ['de_DE-thorsten-high'], 'fr': ['fr_FR-tom-medium'], 'pt': ['pt_PT']}
 rows = []
 
 
@@ -47,9 +47,10 @@ for lang, (code, voices) in KOKORO.items():
 for lang, voices in PIPER.items():
     for n, voice in enumerate(voices):
         try:
-            subprocess.run(['python', '-m', 'piper.download_voices', voice], check=True)
+            if not os.path.exists(f'{voice}.onnx'):
+                subprocess.run(['python', '-m', 'piper.download_voices', voice], check=True)
             for i, text in enumerate(TEXTS[lang]):
-                subprocess.run(['python', '-m', 'piper', '-m', voice, '-f', '/tmp/p.wav', '--', text], check=True)
+                subprocess.run(['python', '-m', 'piper', '-m', f'{voice}.onnx', '-f', '/tmp/p.wav', '--', text], check=True)
                 mp3('/tmp/p.wav', f'{lang}-piper{n}-{i}')
                 rows.append((lang, voice, text, f'{lang}-piper{n}-{i}'))
         except Exception:
