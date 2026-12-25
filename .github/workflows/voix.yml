@@ -1,0 +1,44 @@
+name: Enregistrement des voix
+on:
+  workflow_dispatch:
+  push:
+    paths: ['outils/textes.json', 'outils/voix.py', '.github/workflows/voix.yml']
+permissions:
+  contents: write
+jobs:
+  voix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: [en, fr, es, it, de, pt]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Installer
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
+          pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q 'kokoro>=0.9.4' soundfile piper-tts
+          python -m spacy download en_core_web_sm
+          BASE=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_PT/tug%C3%A3o/medium/pt_PT-tug%C3%A3o-medium.onnx
+          curl -fsSL "$BASE" -o pt_PT.onnx
+          curl -fsSL "$BASE.json" -o pt_PT.onnx.json
+      - name: Enregistrer
+        run: python outils/voix.py ${{ matrix.lang }}
+      - name: Publier
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          touch .nojekyll
+          git add .nojekyll voix/${{ matrix.lang }}
+          git commit -q -m 'Voix ${{ matrix.lang }}' || exit 0
+          for i in $(seq 1 10); do
+            git pull -q --rebase && git push -q && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1
