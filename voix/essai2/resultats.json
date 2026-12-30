@@ -1,0 +1,352 @@
+{
+ "fichiers": {
+  "onnx/duration_predictor.onnx": 3700147,
+  "onnx/vector_estimator.onnx": 256534781,
+  "onnx/vocoder.onnx": 101424195,
+  "onnx/text_encoder.onnx": 36416150,
+  "onnx/unicode_indexer.json": 277676,
+  "img/Supertonic3_HeroImage.png": 1499338,
+  "img/metrics/s3_vs_measured_wer_range_voxcpm2.png": 197548,
+  "img/metrics/runtime_cpu_gpu_latency_memory.png": 262397,
+  "img/metrics/supertonic2_vs_3_comparison.png": 161950,
+  "voice_styles/F3.json": 290794,
+  "voice_styles/M3.json": 290198,
+  "voice_styles/F5.json": 291479,
+  "voice_styles/F1.json": 292046,
+  "voice_styles/M5.json": 291469,
+  "voice_styles/M1.json": 291748,
+  "voice_styles/M4.json": 291522,
+  "voice_styles/F2.json": 292423,
+  "voice_styles/M2.json": 292055,
+  "voice_styles/F4.json": 291808
+ },
+ "mots": {
+  "fr": {
+   "nous": 33,
+   "telephone": 36,
+   "sur": 50,
+   "rates": [
+    [
+     "chaud",
+     "sure.",
+     false
+    ],
+    [
+     "bateau",
+     "BATU",
+     false
+    ],
+    [
+     "appeler",
+     "Appelez.",
+     false
+    ],
+    [
+     "handball",
+     "En balle.",
+     false
+    ],
+    [
+     "gants",
+     "gone.",
+     false
+    ],
+    [
+     "austère",
+     "Aux stères.",
+     true
+    ],
+    [
+     "coûter",
+     "Coutel.",
+     false
+    ],
+    [
+     "loutre",
+     "l'autre.",
+     true
+    ],
+    [
+     "raviver",
+     "Ravivez.",
+     false
+    ],
+    [
+     "empathie",
+     "en pâtie.",
+     true
+    ],
+    [
+     "cinquante",
+     "cinq ondes.",
+     false
+    ],
+    [
+     "entraver",
+     "en travers.",
+     true
+    ],
+    [
+     "île",
+     "Il.",
+     false
+    ],
+    [
+     "tabouret",
+     "T'abourrez.",
+     false
+    ]
+   ]
+  },
+  "en": {
+   "nous": 43,
+   "telephone": 43,
+   "sur": 50,
+   "rates": [
+    [
+     "meter",
+     "matter.",
+     true
+    ],
+    [
+     "sink",
+     "sync.",
+     false
+    ],
+    [
+     "brake",
+     "break.",
+     false
+    ],
+    [
+     "loss",
+     "Bloss.",
+     true
+    ],
+    [
+     "bland",
+     "blend.",
+     true
+    ],
+    [
+     "bookcase",
+     "case.",
+     true
+    ],
+    [
+     "meteorologist",
+     "meteorologists.",
+     true
+    ]
+   ]
+  },
+  "es": {
+   "nous": 35,
+   "telephone": 49,
+   "sur": 50,
+   "rates": [
+    [
+     "toalla",
+     "tuya.",
+     false
+    ]
+   ]
+  },
+  "de": {
+   "nous": 21,
+   "telephone": 33,
+   "sur": 50,
+   "rates": [
+    [
+     "Lehrbuch",
+     "Buch.",
+     false
+    ],
+    [
+     "arm",
+     "Um",
+     false
+    ],
+    [
+     "Inflation",
+     "Plation.",
+     true
+    ],
+    [
+     "Flagge",
+     "Schlage.",
+     false
+    ],
+    [
+     "Teig",
+     "Taik.",
+     false
+    ],
+    [
+     "sehen",
+     "Zähn.",
+     false
+    ],
+    [
+     "Ball",
+     "",
+     false
+    ],
+    [
+     "Träne",
+     "Tränen.",
+     false
+    ],
+    [
+     "Stolz",
+     "Dolz.",
+     true
+    ],
+    [
+     "scharfsinnig",
+     "Schafsinn.",
+     false
+    ],
+    [
+     "Teilchen",
+     "Teichen.",
+     false
+    ],
+    [
+     "Geldbörse",
+     "Geldböse.",
+     false
+    ],
+    [
+     "eins",
+     "EINST",
+     false
+    ],
+    [
+     "eher",
+     "Ja.",
+     false
+    ],
+    [
+     "Erbse",
+     "Appse.",
+     false
+    ],
+    [
+     "dreizehn",
+     "13",
+     false
+    ],
+    [
+     "Indien",
+     "Indian.",
+     true
+    ]
+   ]
+  },
+  "it": {
+   "nous": 39,
+   "telephone": 42,
+   "sur": 50,
+   "rates": [
+    [
+     "enigmatico",
+     "animatico.",
+     true
+    ],
+    [
+     "spargere",
+     "spargiere.",
+     true
+    ],
+    [
+     "irrilevante",
+     "rilevante.",
+     true
+    ],
+    [
+     "ferrare",
+     "ferrari.",
+     false
+    ],
+    [
+     "vento",
+     "VENT",
+     true
+    ],
+    [
+     "freelance",
+     "Free lunch",
+     true
+    ],
+    [
+     "dozzina",
+     "DODZINA",
+     false
+    ],
+    [
+     "voto",
+     "Sottotitoli a cura di QTSS",
+     false
+    ]
+   ]
+  },
+  "pt": {
+   "nous": 6,
+   "telephone": 40,
+   "sur": 50,
+   "rates": [
+    [
+     "nuance",
+     "Nois.",
+     false
+    ],
+    [
+     "ovo",
+     "of.",
+     false
+    ],
+    [
+     "couve",
+     "",
+     false
+    ],
+    [
+     "quarenta",
+     "40.",
+     false
+    ],
+    [
+     "rascunho",
+     "Khashkunyu.",
+     false
+    ],
+    [
+     "tela",
+     "dela.",
+     false
+    ],
+    [
+     "acender",
+     "acendir.",
+     false
+    ],
+    [
+     "Santinho",
+     "sentindo.",
+     true
+    ],
+    [
+     "carregar",
+     "Carregado.",
+     false
+    ],
+    [
+     "estranho",
+     "e estranho.",
+     false
+    ]
+   ]
+  }
+ }
+}
