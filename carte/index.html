@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CardCraft – Flashcards</title>
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0e0e10;color:#f5f5f7;font:18px/1.5 -apple-system,system-ui,sans-serif}
+main{width:100%;max-width:26rem;padding:2rem 1.5rem;box-sizing:border-box;text-align:center}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 .5rem;overflow-wrap:anywhere}
+p{color:#b9b9c0;margin:0 0 1.5rem}
+a{display:block;text-decoration:none;font-weight:700;padding:.95rem 1.2rem;border-radius:16px;margin-top:.8rem}
+.go{background:#ff9142;color:#0e0e10}
+.get{border:1px solid #3a3a40;color:#f5f5f7}
+small{display:block;margin-top:1.2rem;color:#b9b9c0}
+</style>
+</head>
+<body>
+<main>
+<h1 id="name">CardCraft</h1>
+<p id="count"></p>
+<a class="go" id="go" href="cardcraft://carte" hidden></a>
+<a class="get" id="get" href="https://apps.apple.com/app/id6835155192"></a>
+<small id="tip" hidden></small>
+</main>
+<script>
+// La catégorie est dans l'adresse, après le « # » : rien n'est envoyé au site.
+const T={
+fr:['{0} cartes à apprendre',"Ouvrir dans CardCraft","Télécharger CardCraft gratuitement","Après l'installation, reviens ici et touche « Ouvrir ».","Ce lien est incomplet. Demande à la personne de te le renvoyer."],
+en:['{0} cards to learn','Open in CardCraft','Get CardCraft for free','Once installed, come back here and tap “Open”.','This link is incomplete. Ask the person to send it again.'],
+es:['{0} tarjetas para aprender','Abrir en CardCraft','Descargar CardCraft gratis','Después de instalarla, vuelve aquí y toca «Abrir».','Este enlace está incompleto. Pide que te lo envíen de nuevo.'],
+de:['{0} Karten zum Lernen','In CardCraft öffnen','CardCraft kostenlos laden','Komm nach der Installation hierher zurück und tippe auf „Öffnen“.','Dieser Link ist unvollständig. Bitte die Person, ihn noch einmal zu senden.'],
+it:['{0} carte da imparare','Apri in CardCraft','Scarica CardCraft gratis','Dopo l’installazione, torna qui e tocca «Apri».','Questo link è incompleto. Chiedi di inviartelo di nuovo.'],
+pt:['{0} cartões para aprender','Abrir na CardCraft','Obter a CardCraft grátis','Depois de instalar, volta aqui e toca em «Abrir».','Este link está incompleto. Pede para to enviarem de novo.']};
+const lang=(navigator.language||'en').slice(0,2),t=T[lang]||T.en,$=id=>document.getElementById(id);
+document.documentElement.lang=T[lang]?lang:'en';
+$('get').textContent=t[2];
+async function read(code){
+  const raw=atob(code.replace(/-/g,'+').replace(/_/g,'/'));
+  const bytes=Uint8Array.from(raw,c=>c.charCodeAt(0));
+  const text=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+  return JSON.parse(text);
+}
+async function show(){
+  const code=location.hash.slice(1);
+  if(!/^[A-Za-z0-9_-]{20,}$/.test(code)){$('count').textContent=t[4];return;}
+  $('go').href='cardcraft://carte#'+code;$('go').textContent=t[1];$('go').hidden=false;
+  $('tip').textContent=t[3];$('tip').hidden=false;
+  try{const c=await read(code);$('name').textContent=c.name;$('count').textContent=t[0].replace('{0}',c.cards.length);}
+  catch(e){$('name').textContent='CardCraft';}
+}
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
