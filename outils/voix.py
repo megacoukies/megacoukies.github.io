@@ -40,9 +40,10 @@ def spoken(text, lang):
     return s if re.search(r'\w', s) else text
 
 
-def main(lang):
-    with open('outils/textes.json', encoding='utf-8') as f:
-        texts = json.load(f)[lang]
+def main(lang, texts=None):
+    if texts is None:
+        with open('outils/textes.json', encoding='utf-8') as f:
+            texts = json.load(f)[lang]
     out = f'voix/{lang}'
     os.makedirs(out, exist_ok=True)
     names = {t: fingerprint(t) for t in texts}
