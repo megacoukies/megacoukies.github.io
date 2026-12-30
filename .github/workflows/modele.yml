@@ -1,0 +1,41 @@
+name: Voix du téléphone, version légère
+on:
+  workflow_dispatch:
+  push:
+    paths: ['outils/modele.py', '.github/workflows/modele.yml']
+permissions:
+  contents: write
+jobs:
+  modele:
+    runs-on: macos-15
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Installer
+        run: |
+          brew install -q ffmpeg
+          pip install -q coremltools huggingface_hub soundfile faster-whisper 'numpy<2.3'
+      - name: Préparer
+        run: python outils/modele.py
+      - name: Publier
+        if: always()
+        run: |
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ -d /tmp/modele ]; then
+            url=$(git config --get remote.origin.url)
+            auth=$(git config --get http.https://github.com/.extraheader || true)
+            cd /tmp/modele && git init -q -b modele && git add -A && git commit -q -m 'Voix du téléphone, version légère'
+            git -c "http.https://github.com/.extraheader=$auth" push -q -f "$url" modele
+            cd - >/dev/null
+          fi
+          git add voix/essai3 || exit 0
+          git commit -q -m 'Voix 2, complète et légère' || exit 0
+          for i in $(seq 1 10); do
+            git pull -q --rebase && git push -q && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1
