@@ -1,0 +1,32 @@
+name: Narration des vidéos
+on:
+  workflow_dispatch:
+  push:
+    paths: ['outils/narration.json', 'outils/narration.py', '.github/workflows/narration.yml']
+permissions:
+  contents: write
+concurrency:
+  group: narration
+  cancel-in-progress: true
+jobs:
+  narration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q supertonic soundfile faster-whisper
+      - run: python outils/narration.py
+      - name: Publier
+        if: always()
+        run: |
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          url=$(git config --get remote.origin.url)
+          auth=$(git config --get http.https://github.com/.extraheader || true)
+          cd /tmp/narration && git init -q -b fichiers && git add -A && git commit -q -m "Narration"
+          git -c "http.https://github.com/.extraheader=$auth" push -q -f "$url" "HEAD:refs/heads/narration"
