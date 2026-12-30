@@ -4,6 +4,9 @@ Réduit les modèles (poids en 8 bits), les compile, mesure la part de mots seul
 reconnus par Whisper avant et après, et écrit :
 - voix/essai3/ : page d'écoute et resultats.json ;
 - /tmp/modele/ : fichiers à embarquer dans l'app (branche « modele »).
+
+« modele.py reduire » s'arrête aux fichiers de l'app : cette partie marche sans
+Mac. Le reste a besoin d'un Mac, seul capable de faire tourner les modèles.
 """
 import html, json, os, random, re, shutil, subprocess, sys, unicodedata
 from pathlib import Path
@@ -72,6 +75,7 @@ def plain(s):
 
 
 OUT.mkdir(parents=True, exist_ok=True)
+REDUCE = 'reduire' in sys.argv
 versions = {'complet': folder('complet', False), 'leger': folder('leger', True)}
 info = {'octets': {v: {n: size(d / f'{n}.mlpackage') for n in NAMES} for v, d in versions.items()}, 'mots': {}}
 print(json.dumps(info, indent=1), flush=True)
@@ -80,10 +84,16 @@ print(json.dumps(info, indent=1), flush=True)
 shutil.rmtree(APP, ignore_errors=True)
 APP.mkdir()
 for n in NAMES:
-    subprocess.run(['xcrun', 'coremlcompiler', 'compile', str(versions['leger'] / f'{n}.mlpackage'), str(APP)], check=True)
+    if REDUCE:
+        shutil.copytree(versions['leger'] / f'{n}.mlpackage', APP / f'{n}.mlpackage')
+    else:
+        subprocess.run(['xcrun', 'coremlcompiler', 'compile', str(versions['leger'] / f'{n}.mlpackage'), str(APP)], check=True)
 for f in ('tts.json', 'unicode_indexer.json', 'LICENSE', 'voice_styles/F2.json'):
     shutil.copy(src / f, APP)
 print('app', size(APP), flush=True)
+(APP / 'octets.json').write_text(json.dumps(info['octets'], indent=1))
+if REDUCE:
+    sys.exit()
 
 voices = {v: infer.Supertonic3TTS(d, ct.ComputeUnit.CPU_ONLY) for v, d in versions.items()}
 page = ['<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
