@@ -10,6 +10,11 @@ concurrency:
   cancel-in-progress: true
 jobs:
   narration:
+    strategy:
+      fail-fast: false
+      matrix:
+        voix: [F2, M1]
+        part: [0, 1, 2, 3, 4]
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -20,7 +25,7 @@ jobs:
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q supertonic soundfile faster-whisper
-      - run: python outils/narration.py
+      - run: python outils/narration.py ${{ matrix.voix }} ${{ matrix.part }}
       - name: Publier
         if: always()
         run: |
@@ -29,4 +34,4 @@ jobs:
           url=$(git config --get remote.origin.url)
           auth=$(git config --get http.https://github.com/.extraheader || true)
           cd /tmp/narration && git init -q -b fichiers && git add -A && git commit -q -m "Narration"
-          git -c "http.https://github.com/.extraheader=$auth" push -q -f "$url" "HEAD:refs/heads/narration"
+          git -c "http.https://github.com/.extraheader=$auth" push -q -f "$url" "HEAD:refs/heads/narration-${{ matrix.voix }}-${{ matrix.part }}"
