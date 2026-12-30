@@ -121,12 +121,12 @@
 },
 "segs": [
 {
-"l": "fr",
-"t": "Actually, ça veut dire"
+"l": "en",
+"t": "Actually."
 },
 {
 "l": "fr",
-"t": "en fait."
+"t": "Ça veut dire : en fait."
 }
 ]
 },
@@ -229,12 +229,12 @@
 },
 "segs": [
 {
-"l": "fr",
-"t": "Library, c'est"
+"l": "en",
+"t": "Library."
 },
 {
 "l": "fr",
-"t": "la bibliothèque."
+"t": "C'est la bibliothèque."
 }
 ]
 },
@@ -912,7 +912,7 @@
 },
 {
 "l": "fr",
-"t": "Gênant !"
+"t": "C'est gênant, ou maladroit."
 }
 ]
 },
@@ -1234,28 +1234,44 @@
 "k": "list",
 "title": "Tu connais ces mots ?",
 "items": [
-"A1 · bread",
-"A2 · noisy",
-"B1 · neighbour",
-"B2 · awkward"
+"A1 · bread = pain",
+"A2 · noisy = bruyant",
+"B1 · neighbour = voisin",
+"B2 · awkward = gênant"
 ]
 },
 "segs": [
 {
 "l": "fr",
-"t": "Débutant : bread, le pain."
+"t": "Niveau débutant."
+},
+{
+"l": "en",
+"t": "Bread."
 },
 {
 "l": "fr",
-"t": "Élémentaire : noisy, bruyant."
+"t": "Niveau élémentaire."
+},
+{
+"l": "en",
+"t": "Noisy."
 },
 {
 "l": "fr",
-"t": "Intermédiaire : neighbour, le voisin."
+"t": "Niveau intermédiaire."
+},
+{
+"l": "en",
+"t": "Neighbour."
 },
 {
 "l": "fr",
-"t": "Avancé : awkward, gênant."
+"t": "Et niveau avancé."
+},
+{
+"l": "en",
+"t": "Awkward."
 }
 ]
 },
@@ -1626,7 +1642,8 @@
 [
 "create"
 ]
-]
+],
+"hl": "name"
 },
 "segs": [
 {
@@ -1732,11 +1749,9 @@
 "s": [
 [
 "create"
+]
 ],
-[
-"image"
-]
-]
+"hl": "img"
 },
 "segs": [
 {
@@ -1924,7 +1939,8 @@
 [
 "badges"
 ]
-]
+],
+"hl": "flame"
 },
 "segs": [
 {
@@ -2016,7 +2032,8 @@
 [
 "home"
 ]
-]
+],
+"hl": "flame"
 },
 "segs": [
 {
@@ -2097,7 +2114,8 @@
 [
 "home"
 ]
-]
+],
+"hl": "flame"
 },
 "segs": [
 {
@@ -2718,7 +2736,8 @@
 [
 "home"
 ]
-]
+],
+"hl": "rev"
 },
 "segs": [
 {

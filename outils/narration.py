@@ -1,5 +1,5 @@
 """Narration des vidéos : un mp3 par vidéo et par voix, avec le moment de chaque mot."""
-import json, os, re, subprocess, unicodedata
+import json, os, re, subprocess, sys, unicodedata
 import numpy as np, soundfile as sf
 from supertonic import TTS
 from faster_whisper import WhisperModel
@@ -21,7 +21,7 @@ def say(text, lang, voice):
             text = text.replace(a, b)
     best = None
     for _ in range(3):
-        wav, _d = tts.synthesize(text=text, lang=lang, voice_style=tts.get_voice_style(voice_name=voice), total_steps=16, speed=1.12 if lang == 'fr' else 1.0)
+        wav, _d = tts.synthesize(text=text, lang=lang, voice_style=tts.get_voice_style(voice_name=voice), total_steps=16, speed=.98 if lang == 'fr' else .9)
         wav = np.asarray(wav, dtype=np.float32).reshape(-1)
         loud = np.flatnonzero(np.abs(wav) > 0.01)
         wav = wav[max(0, loud[0] - 900):loud[-1] + 2600]
@@ -40,8 +40,9 @@ def say(text, lang, voice):
 
 with open('outils/narration.json', encoding='utf-8') as f:
     videos = json.load(f)
-report = {}
-for voice in ('F2', 'M1'):
+VOICE, PART = sys.argv[1], int(sys.argv[2])
+videos = videos[PART::5]
+for voice in (VOICE,):
     for v in videos:
         t, parts, scenes = 0.12, [np.zeros(int(.12 * RATE), np.float32)], []
         for sc in v['scenes']:
@@ -53,7 +54,7 @@ for voice in ('F2', 'M1'):
                     continue
                 score, wav, words = say(s['t'], s['l'], voice)
                 wav = wav / max(.02, np.sqrt((wav ** 2).mean())) * .09
-                gap = np.zeros(int(.13 * RATE), np.float32)
+                gap = np.zeros(int(.2 * RATE), np.float32)
                 segs.append({**s, 'a': round(t, 3), 'b': round(t + len(wav) / RATE, 3), 'score': round(score, 2), 'heard': ' '.join(w[0] for w in words), 'w': [[w, round(a + t, 3), round(b + t, 3)] for w, a, b in words]})
                 parts += [wav, gap]; t += (len(wav) + len(gap)) / RATE
             scenes.append({'v': sc['v'], 'segs': segs})
