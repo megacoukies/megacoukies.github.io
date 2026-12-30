@@ -1,0 +1,14 @@
+{
+ "complet": {
+  "DurationPredictor": 1899724,
+  "TextEncoder": 18174622,
+  "VectorEstimator": 128008056,
+  "Vocoder": 50743824
+ },
+ "leger": {
+  "DurationPredictor": 1042244,
+  "TextEncoder": 9271352,
+  "VectorEstimator": 64561710,
+  "Vocoder": 25530269
+ }
+}
