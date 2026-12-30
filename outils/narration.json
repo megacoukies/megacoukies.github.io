@@ -1,0 +1,2888 @@
+[
+{
+"id": "01-ecureuil",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Tu sais dire",
+"*écureuil*",
+"en anglais ?"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu sais dire écureuil en anglais ? Tu as trois secondes."
+}
+]
+},
+{
+"v": {
+"k": "quiz",
+"w": "écureuil",
+"o": [
+"squirrel",
+"squeeze",
+"square",
+"scroll"
+],
+"ok": 0,
+"l": "fr",
+"reveal": 1
+},
+"segs": [
+{
+"p": 2.6
+},
+{
+"l": "en",
+"t": "Squirrel."
+},
+{
+"l": "fr",
+"t": "Presque personne ne le connaît, et tout le monde le prononce mal."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"front",
+"back"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Dans CardCraft, tu écoutes le mot, tu retournes la carte, et l'app te le repose pile avant que tu l'oublies."
+}
+]
+},
+{
+"v": {
+"k": "num",
+"n": 6000,
+"label": "mots et phrases",
+"suffix": "+"
+},
+"segs": [
+{
+"l": "fr",
+"t": "Et il y en a plus de six mille comme ça, du niveau débutant au niveau expert."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "L'app s'appelle CardCraft, et tu peux la télécharger gratuitement sur l'App Store. Scanne le QR code, ou clique sur le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "02-actually",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Arrête de",
+"traduire",
+"*« actually »*",
+"par actuellement"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Arrête de traduire actually par actuellement. C'est faux !"
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "actually",
+"b": "en fait",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "Actually, ça veut dire"
+},
+{
+"l": "fr",
+"t": "en fait."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "currently",
+"b": "actuellement",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "Et actuellement, ça se dit"
+},
+{
+"l": "en",
+"t": "currently."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"themes"
+],
+[
+"a1"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Des pièges comme celui-là, il y en a partout en anglais. CardCraft te les fait réviser par niveau et par thème, avec l'audio de chaque mot."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"front",
+"back"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu notes si c'était facile ou difficile, et l'app s'occupe du reste."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "C'est CardCraft, gratuite sur l'App Store. Scanne le QR code juste ici, ou va voir le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "03-library",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"*« Library »*",
+"ne veut pas dire",
+"librairie"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Library ne veut pas dire librairie. Et tu t'es sûrement déjà fait avoir."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "library",
+"b": "bibliothèque",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "Library, c'est"
+},
+{
+"l": "fr",
+"t": "la bibliothèque."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "bookshop",
+"b": "librairie",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "La librairie, c'est"
+},
+{
+"l": "en",
+"t": "bookshop."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"quiz0",
+"quiz1"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Pour ne plus jamais les confondre, teste-toi avec le mode quiz de CardCraft : un mot, quatre réponses, et tu sais tout de suite si tu as bon."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"stats"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "En quelques minutes par jour, tu vois ta progression monter, niveau par niveau."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "Télécharge CardCraft gratuitement sur l'App Store : le QR code est là, et le lien est en description."
+}
+]
+}
+]
+},
+{
+"id": "04-eventually",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Ce mot anglais",
+"*piège*",
+"tous les Français"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Ce mot anglais piège presque tous les Français."
+}
+]
+},
+{
+"v": {
+"k": "quiz",
+"w": "eventually",
+"o": [
+"éventuellement",
+"finalement",
+"évidemment",
+"en ce moment"
+],
+"ok": 1,
+"l": "en",
+"reveal": 2
+},
+"segs": [
+{
+"l": "en",
+"t": "Eventually."
+},
+{
+"p": 2.4
+},
+{
+"l": "fr",
+"t": "Ce n'est pas éventuellement. C'est finalement !"
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"back"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Si tu t'es trompé, c'est normal. Dans CardCraft, tu appuies sur difficile, et la carte revient deux cartes plus tard."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"stats"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu la revois jusqu'à ce qu'elle rentre pour de bon. C'est la répétition espacée."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "L'app s'appelle CardCraft, et tu peux la télécharger gratuitement sur l'App Store. Scanne le QR code, ou clique sur le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "05-catsdogs",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"En anglais,",
+"il pleut des",
+"*chats et des chiens*"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "En anglais, il pleut des chats et des chiens. Non, je ne plaisante pas."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "It's raining cats and dogs.",
+"b": "Il pleut des cordes.",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "It's raining cats and dogs."
+},
+{
+"l": "fr",
+"t": "Ça veut dire : il pleut des cordes."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "to spill the beans",
+"b": "cracher le morceau",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "To spill the beans."
+},
+{
+"l": "fr",
+"t": "Renverser les haricots, c'est cracher le morceau."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"themes"
+],
+[
+"front"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "CardCraft a des catégories entières d'expressions et de proverbes, avec l'audio, pour enfin comprendre les vrais dialogues."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "C'est CardCraft, gratuite sur l'App Store. Scanne le QR code juste ici, ou va voir le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "06-breakaleg",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Si on te dit",
+"*« Break a leg »*",
+"ne t'énerve pas"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Si un Anglais te dit break a leg, surtout, ne t'énerve pas."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "Break a leg!",
+"b": "Bonne chance !",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "Mot à mot, ça veut dire casse-toi une jambe. Mais en vrai,"
+},
+{
+"l": "fr",
+"t": "il te souhaite bonne chance !"
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "a piece of cake",
+"b": "très facile",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "A piece of cake."
+},
+{
+"l": "fr",
+"t": "Ce n'est pas une part de gâteau. C'est quelque chose de très facile."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"themes"
+],
+[
+"front",
+"back"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Ces expressions, l'école te les apprend rarement. CardCraft les a rangées pour toi, prêtes à réviser."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "Télécharge CardCraft gratuitement sur l'App Store : le QR code est là, et le lien est en description."
+}
+]
+}
+]
+},
+{
+"id": "07-3expressions",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"*3 expressions*",
+"que l'école ne",
+"t'apprend pas"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Trois expressions anglaises que l'école ne t'apprend pas."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "once in a blue moon",
+"b": "très rarement",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "Once in a blue moon."
+},
+{
+"l": "fr",
+"t": "Une fois à la lune bleue : très rarement."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "to get cold feet",
+"b": "se dégonfler",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "To get cold feet."
+},
+{
+"l": "fr",
+"t": "Avoir les pieds froids : se dégonfler."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "to be over the moon",
+"b": "être aux anges",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "To be over the moon."
+},
+{
+"l": "fr",
+"t": "Être au-dessus de la lune : être aux anges."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"themes"
+],
+[
+"front"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Il y en a plein d'autres dans CardCraft. Mets tes préférées en favoris, et ressors-les au bon moment."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "L'app s'appelle CardCraft, et tu peux la télécharger gratuitement sur l'App Store. Scanne le QR code, ou clique sur le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "08-relire",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Arrête de",
+"*relire*",
+"tes listes",
+"de vocabulaire"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Arrête de relire tes listes de vocabulaire. Tu perds ton temps."
+}
+]
+},
+{
+"v": {
+"k": "vs",
+"bad": "Relire sa liste",
+"good": "Se tester",
+"at": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "Quand tu relis, tu as l'impression de savoir. Mais le lendemain, tout a disparu."
+},
+{
+"l": "fr",
+"t": "Ce qui marche, c'est de te tester, puis de revoir le mot juste avant de l'oublier."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"front",
+"back"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "C'est exactement ce que fait CardCraft. Tu essaies de te souvenir, tu retournes la carte, et tu notes ta réponse."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"home"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Les mots faciles s'espacent, les mots difficiles reviennent. Et toi, tu retiens."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "C'est CardCraft, gratuite sur l'App Store. Scanne le QR code juste ici, ou va voir le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "09-4boutons",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Ces *4 boutons*",
+"vont changer",
+"ta façon",
+"d'apprendre"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Ces quatre boutons vont changer ta façon d'apprendre."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"back"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "À chaque carte, tu dis juste si c'était dur ou pas."
+}
+]
+},
+{
+"v": {
+"k": "list",
+"title": "Ta réponse décide",
+"items": [
+"Très facile → dans 12 jours",
+"Facile → dans 8 jours",
+"Moyen → fin de séance",
+"Difficile → dans 2 cartes"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Très facile ? Tu la revois dans plusieurs jours."
+},
+{
+"l": "fr",
+"t": "Facile ? Un peu plus tôt."
+},
+{
+"l": "fr",
+"t": "Moyen ? À la fin de la séance."
+},
+{
+"l": "fr",
+"t": "Difficile ? Deux cartes plus tard."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"home"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "CardCraft calcule tout pour toi. Tu ne révises plus au hasard : tu révises ce dont tu as besoin."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "Télécharge CardCraft gratuitement sur l'App Store : le QR code est là, et le lien est en description."
+}
+]
+}
+]
+},
+{
+"id": "10-quiz",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Ton niveau",
+"d'anglais en",
+"*3 questions*"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Trois mots. Trois secondes chacun. On voit ton niveau d'anglais ?"
+}
+]
+},
+{
+"v": {
+"k": "quiz",
+"w": "awkward",
+"o": [
+"gênant",
+"avancé",
+"réveillé",
+"étrange"
+],
+"ok": 0,
+"l": "en",
+"reveal": 2
+},
+"segs": [
+{
+"l": "en",
+"t": "Awkward."
+},
+{
+"p": 2.0
+},
+{
+"l": "fr",
+"t": "Gênant !"
+}
+]
+},
+{
+"v": {
+"k": "quiz",
+"w": "although",
+"o": [
+"aussi",
+"bien que",
+"ensemble",
+"pourtant pas"
+],
+"ok": 1,
+"l": "en",
+"reveal": 2
+},
+"segs": [
+{
+"l": "en",
+"t": "Although."
+},
+{
+"p": 2.0
+},
+{
+"l": "fr",
+"t": "Bien que."
+}
+]
+},
+{
+"v": {
+"k": "quiz",
+"w": "to deceive",
+"o": [
+"décevoir",
+"décider",
+"tromper",
+"recevoir"
+],
+"ok": 2,
+"l": "en",
+"reveal": 2
+},
+"segs": [
+{
+"l": "en",
+"t": "To deceive."
+},
+{
+"p": 2.0
+},
+{
+"l": "fr",
+"t": "Tromper. Pas décevoir !"
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"quiz0",
+"quiz1"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Alors, combien sur trois ? Dis-le en commentaire. Le même quiz t'attend dans CardCraft, avec six mille mots."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "L'app s'appelle CardCraft, et tu peux la télécharger gratuitement sur l'App Store. Scanne le QR code, ou clique sur le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "11-dictee",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Tu *lis*",
+"l'anglais, mais",
+"tu ne comprends",
+"rien *à l'oral* ?"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu sais lire l'anglais, mais dès que quelqu'un parle, tu es perdu ?"
+}
+]
+},
+{
+"v": {
+"k": "vs",
+"bad": "Lire les mots",
+"good": "Les entendre",
+"at": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "C'est normal. Tu as appris avec les yeux,"
+},
+{
+"l": "fr",
+"t": "jamais avec les oreilles."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"dict0"
+],
+[
+"dict1"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Active le mode dictée de CardCraft. La carte reste cachée, tu entends seulement le mot. À toi de le reconnaître, puis tu révèles la réponse."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"home"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Quelques minutes par jour, et ton oreille s'habitue vraiment."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "C'est CardCraft, gratuite sur l'App Store. Scanne le QR code juste ici, ou va voir le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "12-6langues",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"*« Papillon »*",
+"dans 6 langues.",
+"Laquelle est",
+"la plus belle ?"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Papillon, dans six langues. Laquelle est la plus belle ?"
+}
+]
+},
+{
+"v": {
+"k": "six",
+"items": [
+[
+"fr",
+"papillon"
+],
+[
+"en",
+"butterfly"
+],
+[
+"es",
+"mariposa"
+],
+[
+"it",
+"farfalla"
+],
+[
+"pt",
+"borboleta"
+],
+[
+"de",
+"Schmetterling"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Papillon."
+},
+{
+"l": "en",
+"t": "Butterfly."
+},
+{
+"l": "es",
+"t": "Mariposa."
+},
+{
+"l": "it",
+"t": "Farfalla."
+},
+{
+"l": "pt",
+"t": "Borboleta."
+},
+{
+"l": "de",
+"t": "Schmetterling!"
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"langs"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Dans CardCraft, tu choisis ta langue, puis celle que tu veux apprendre. Les six sont là, dans tous les sens, avec la même quantité de mots."
+}
+]
+},
+{
+"v": {
+"k": "hook",
+"lines": [
+"Ta préférée ?",
+"*Dis-le*",
+"*en commentaire*"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Dis-moi ta préférée en commentaire."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "Télécharge CardCraft gratuitement sur l'App Store : le QR code est là, et le lien est en description."
+}
+]
+}
+]
+},
+{
+"id": "13-niveaux",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"De *A1* à *C2*,",
+"jusqu'où",
+"tu vas ?"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "De A1 à C2, jusqu'où tu vas en anglais ?"
+}
+]
+},
+{
+"v": {
+"k": "list",
+"title": "Tu connais ces mots ?",
+"items": [
+"A1 · bread",
+"A2 · noisy",
+"B1 · neighbour",
+"B2 · awkward"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Débutant : bread, le pain."
+},
+{
+"l": "fr",
+"t": "Élémentaire : noisy, bruyant."
+},
+{
+"l": "fr",
+"t": "Intermédiaire : neighbour, le voisin."
+},
+{
+"l": "fr",
+"t": "Avancé : awkward, gênant."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"levels"
+],
+[
+"a1"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu as bloqué quelque part ? Alors tu sais où commencer. Dans CardCraft, tout est rangé par niveau, et tu vois combien de mots tu as déjà appris."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "L'app s'appelle CardCraft, et tu peux la télécharger gratuitement sur l'App Store. Scanne le QR code, ou clique sur le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "14-voyage",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Tu pars",
+"*en voyage* ?",
+"Apprends ça",
+"avant"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu pars en voyage ? Apprends au moins ces trois phrases."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "My luggage is lost.",
+"b": "Mes bagages sont perdus.",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "My luggage is lost."
+},
+{
+"l": "fr",
+"t": "Mes bagages sont perdus."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "I'd like a window seat.",
+"b": "Je voudrais une place côté fenêtre.",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "I'd like a window seat."
+},
+{
+"l": "fr",
+"t": "Je voudrais une place côté fenêtre."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "Can you call me a taxi?",
+"b": "Pouvez-vous m'appeler un taxi ?",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "Can you call me a taxi?"
+},
+{
+"l": "fr",
+"t": "Pouvez-vous m'appeler un taxi ?"
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"themes"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "CardCraft a tout un thème voyage, en six langues. Tu révises dans la file d'attente, et tu te débrouilles à l'arrivée."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "C'est CardCraft, gratuite sur l'App Store. Scanne le QR code juste ici, ou va voir le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "15-resto",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Au *resto*",
+"à l'étranger",
+"sans paniquer"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Comment commander au restaurant en anglais, sans paniquer."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "What do you recommend?",
+"b": "Que recommandez-vous ?",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "What do you recommend?"
+},
+{
+"l": "fr",
+"t": "Que recommandez-vous ?"
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "I'll have the same.",
+"b": "Je prendrai la même chose.",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "I'll have the same."
+},
+{
+"l": "fr",
+"t": "Je prendrai la même chose."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "Can we split the bill?",
+"b": "Peut-on partager l'addition ?",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "Can we split the bill?"
+},
+{
+"l": "fr",
+"t": "Peut-on partager l'addition ?"
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"themes"
+],
+[
+"front",
+"back"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Écoute-les, répète-les, et garde-les en favoris dans CardCraft. Tu les auras toujours dans ta poche."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "Télécharge CardCraft gratuitement sur l'App Store : le QR code est là, et le lien est en description."
+}
+]
+}
+]
+},
+{
+"id": "16-liste",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"*30 mots*",
+"à apprendre",
+"pour demain ?"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Trente mots à apprendre pour demain ? J'ai un truc pour toi."
+}
+]
+},
+{
+"v": {
+"k": "vs",
+"bad": "Recopier à la main",
+"good": "Coller la liste",
+"at": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu peux recopier tes fiches pendant une heure."
+},
+{
+"l": "fr",
+"t": "Ou tu copies ta liste, et tu la colles."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"create"
+],
+[
+"paste"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Dans CardCraft, tu colles tout d'un coup, une ligne par mot, ou même deux colonnes d'un tableau. L'app crée toutes les cartes, avec la voix."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"quiz0",
+"quiz1"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu lances un quiz, et tu révises tout de suite. Envoie ça à quelqu'un qui a un contrôle demain."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "L'app s'appelle CardCraft, et tu peux la télécharger gratuitement sur l'App Store. Scanne le QR code, ou clique sur le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "17-partage",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"*Une seule*",
+"*personne*",
+"fait les fiches.",
+"Toute la classe",
+"les a."
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Une seule personne fait les fiches, et toute la classe les a."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"create"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Crée ta catégorie dans CardCraft, avec tes mots et leur traduction."
+}
+]
+},
+{
+"v": {
+"k": "list",
+"title": "Partager en 3 étapes",
+"items": [
+"Tu crées ta catégorie",
+"Tu appuies sur Partager",
+"Tu envoies le lien"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Un : tu crées ta catégorie."
+},
+{
+"l": "fr",
+"t": "Deux : tu appuies sur partager."
+},
+{
+"l": "fr",
+"t": "Trois : tu envoies le lien au groupe."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"home"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tes amis ouvrent le lien, et toutes les cartes arrivent dans leur app. Identifie celui qui n'a jamais ses cours."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "C'est CardCraft, gratuite sur l'App Store. Scanne le QR code juste ici, ou va voir le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "18-images",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Ton cerveau",
+"*adore*",
+"*les images*"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Ton cerveau adore les images. Alors sers-t'en pour apprendre !"
+}
+]
+},
+{
+"v": {
+"k": "vs",
+"bad": "Un mot tout seul",
+"good": "Un mot + une image",
+"at": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "Un mot tout seul, ça s'oublie vite."
+},
+{
+"l": "fr",
+"t": "Un mot avec une image, ça s'accroche."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"create"
+],
+[
+"image"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Dans CardCraft, tu crées ta carte, et tu ajoutes ta propre photo. Ton chien, ta cuisine, tes vacances."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"home"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Plus l'image te parle, plus le mot reste. Et l'app te le repose au bon moment."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "Télécharge CardCraft gratuitement sur l'App Store : le QR code est là, et le lien est en description."
+}
+]
+}
+]
+},
+{
+"id": "19-pasquelangues",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"*Une app*",
+"*de langues* ?",
+"Pas seulement."
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu crois que c'est une app de langues ? Pas seulement."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "1789",
+"b": "la Révolution française",
+"lf": "fr",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tes dates d'histoire :"
+},
+{
+"l": "fr",
+"t": "mille sept cent quatre-vingt-neuf, la Révolution."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "La capitale de l'Australie ?",
+"b": "Canberra",
+"lf": "fr",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tes capitales :"
+},
+{
+"l": "fr",
+"t": "Canberra. Eh non, pas Sydney."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"nolang"
+],
+[
+"create"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Dans CardCraft, tu peux retirer les langues et garder uniquement tes propres cartes. Une question devant, la réponse derrière."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"home"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Médecine, code de la route, bac : si ça tient sur une carte, tu peux le retenir."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "L'app s'appelle CardCraft, et tu peux la télécharger gratuitement sur l'App Store. Scanne le QR code, ou clique sur le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "20-flamme",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"*7 jours*",
+"d'affilée.",
+"Tu tiens ?"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Sept jours d'affilée. Je te mets au défi."
+}
+]
+},
+{
+"v": {
+"k": "num",
+"n": 7,
+"label": "jours d'affilée",
+"suffix": ""
+},
+"segs": [
+{
+"l": "fr",
+"t": "Une petite séance par jour, et ta flamme grandit."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"home"
+],
+[
+"badges"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Dans CardCraft, chaque jour compte. Trois jours, une semaine, un mois, cent jours : tu débloques des récompenses à chaque étape."
+}
+]
+},
+{
+"v": {
+"k": "list",
+"title": "Le défi",
+"items": [
+"Jour 1 : tu commences",
+"Jour 3 : un succès débloqué",
+"Jour 7 : une semaine de flamme"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Jour un, tu commences."
+},
+{
+"l": "fr",
+"t": "Jour trois, un succès débloqué."
+},
+{
+"l": "fr",
+"t": "Jour sept, c'est une habitude. Commente un, et reviens demain."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "C'est CardCraft, gratuite sur l'App Store. Scanne le QR code juste ici, ou va voir le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "21-joker",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Tu as raté",
+"*un jour* ?",
+"Ta flamme n'est",
+"pas perdue"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu as raté un jour, et tu as perdu toute ta série ? Quelle horreur."
+}
+]
+},
+{
+"v": {
+"k": "vs",
+"bad": "Repartir de zéro",
+"good": "Récupérer sa flamme",
+"at": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "Avec beaucoup d'apps, tu repars de zéro, et tu abandonnes."
+},
+{
+"l": "fr",
+"t": "Avec CardCraft, tu as une seconde chance."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"home"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Si tu as raté la veille, tu regardes une pub, et ta flamme repart exactement où elle était."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"badges"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Parce qu'un jour raté, ça arrive. Ce qui compte, c'est de revenir le lendemain."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "Télécharge CardCraft gratuitement sur l'App Store : le QR code est là, et le lien est en description."
+}
+]
+}
+]
+},
+{
+"id": "22-20mots",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"*20 mots*",
+"par jour",
+"pendant 1 an"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Vingt mots par jour pendant un an, ça donne quoi ?"
+}
+]
+},
+{
+"v": {
+"k": "num",
+"n": 7300,
+"label": "mots révisés en un an",
+"suffix": ""
+},
+"segs": [
+{
+"l": "fr",
+"t": "Sept mille trois cents mots révisés. C'est plus que tout le catalogue de l'app !"
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"goal"
+],
+[
+"home"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Dans CardCraft, tu choisis ton objectif du jour, et l'anneau se remplit à chaque carte."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"stats"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Et si vingt c'est trop, commence par moins. Le secret, ce n'est pas d'en faire beaucoup. C'est d'en faire tous les jours."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "L'app s'appelle CardCraft, et tu peux la télécharger gratuitement sur l'App Store. Scanne le QR code, ou clique sur le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "23-rappel",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Tu dis toujours",
+"*« je m'y mets »*",
+"*« demain »*"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu dis toujours : je m'y mets demain. Et demain, tu oublies."
+}
+]
+},
+{
+"v": {
+"k": "vs",
+"bad": "Compter sur sa motivation",
+"good": "Avoir un rappel",
+"at": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "Le problème, ce n'est pas ta motivation."
+},
+{
+"l": "fr",
+"t": "C'est que personne ne te le rappelle."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"settings"
+],
+[
+"goal"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Dans CardCraft, tu actives le rappel quotidien, tu choisis ton heure, et ton téléphone te prévient."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"front",
+"back"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Dans le bus, au lit, pendant la pause : tu ouvres, tu fais ta séance, et c'est plié."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "C'est CardCraft, gratuite sur l'App Store. Scanne le QR code juste ici, ou va voir le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "24-stats",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Tu apprends",
+"mais tu as",
+"l'impression de",
+"*stagner* ?"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu apprends, mais tu as l'impression de stagner ?"
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"stats"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Regarde. Dans CardCraft, chaque niveau a sa barre de progression, de A1 à C2. Tu vois exactement où tu en es."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"levels"
+],
+[
+"badges"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu vois aussi combien de mots il te reste dans chaque catégorie, et les succès que tu as débloqués."
+}
+]
+},
+{
+"v": {
+"k": "hook",
+"lines": [
+"Dix mots",
+"aujourd'hui.",
+"*Cent*",
+"la semaine",
+"prochaine."
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Dix mots aujourd'hui, cent bientôt. Quand tu vois tes progrès, tu n'as plus envie d'arrêter."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "Télécharge CardCraft gratuitement sur l'App Store : le QR code est là, et le lien est en description."
+}
+]
+}
+]
+},
+{
+"id": "25-argot",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"*L'argot*",
+"que ton prof",
+"ne t'apprendra",
+"jamais"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "L'argot anglais que ton prof ne t'apprendra jamais."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "dude",
+"b": "mec",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "Dude."
+},
+{
+"l": "fr",
+"t": "Mec."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "broke",
+"b": "fauché",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "I'm broke."
+},
+{
+"l": "fr",
+"t": "Je suis fauché."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "creepy",
+"b": "flippant",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "That's creepy."
+},
+{
+"l": "fr",
+"t": "C'est flippant."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "to freak out",
+"b": "paniquer",
+"lf": "en",
+"lb": "fr",
+"flip": 1
+},
+"segs": [
+{
+"l": "en",
+"t": "Don't freak out!"
+},
+{
+"l": "fr",
+"t": "Ne panique pas !"
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"themes"
+],
+[
+"front"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tout ça est dans CardCraft, dans une catégorie argot, avec la prononciation. Enregistre cette vidéo, tu en auras besoin en regardant tes séries."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "L'app s'appelle CardCraft, et tu peux la télécharger gratuitement sur l'App Store. Scanne le QR code, ou clique sur le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "26-irreguliers",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Les *verbes*",
+"*irréguliers*",
+"sans pleurer"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Les verbes irréguliers, sans pleurer. C'est possible."
+}
+]
+},
+{
+"v": {
+"k": "vs",
+"bad": "go → goed",
+"good": "go → went",
+"at": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu as déjà dit goed ?"
+},
+{
+"l": "fr",
+"t": "Personne ne t'a vu. Mais c'est went."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"themes"
+],
+[
+"quiz0",
+"quiz1"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "CardCraft a une catégorie entière de verbes irréguliers. Tu choisis le mode quiz, et tu les enchaînes comme un jeu."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"back"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Ceux que tu rates reviennent tout de suite. Ceux que tu connais te laissent tranquille. Fini les tableaux à réciter par cœur."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "C'est CardCraft, gratuite sur l'App Store. Scanne le QR code juste ici, ou va voir le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "27-paires",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"Apprendre",
+"*l'espagnol*",
+"depuis l'italien ?"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Apprendre l'espagnol depuis l'italien ? Oui, c'est possible."
+}
+]
+},
+{
+"v": {
+"k": "card",
+"f": "la farfalla",
+"b": "la mariposa",
+"lf": "it",
+"lb": "es",
+"flip": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "Dans CardCraft, tu n'es pas obligé de passer par le français ou l'anglais."
+},
+{
+"l": "fr",
+"t": "Tu choisis ta paire, et tout s'adapte."
+}
+]
+},
+{
+"v": {
+"k": "num",
+"n": 30,
+"label": "combinaisons de langues",
+"suffix": ""
+},
+"segs": [
+{
+"l": "fr",
+"t": "Français, anglais, espagnol, allemand, italien, portugais. Trente combinaisons possibles."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"langs"
+],
+[
+"home"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Et tu inverses le sens quand tu veux : d'abord comprendre, ensuite parler. Quelle langue tu veux apprendre en premier ?"
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "Télécharge CardCraft gratuitement sur l'App Store : le QR code est là, et le lien est en description."
+}
+]
+}
+]
+},
+{
+"id": "28-avion",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"*12 heures*",
+"d'avion.",
+"Tu fais quoi ?"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Douze heures d'avion devant toi. Tu fais quoi ?"
+}
+]
+},
+{
+"v": {
+"k": "vs",
+"bad": "Regarder le plafond",
+"good": "Apprendre 100 mots",
+"at": 1
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu peux regarder le plafond."
+},
+{
+"l": "fr",
+"t": "Ou tu peux atterrir avec cent mots de plus."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"premium"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Avec la version Premium de CardCraft, tes séances marchent sans internet, même en mode avion. Tu as aussi un widget sur ton écran d'accueil, et plus de pub entre les séances."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"home"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "C'est un seul achat, pas un abonnement. Et l'app de base reste gratuite."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "L'app s'appelle CardCraft, et tu peux la télécharger gratuitement sur l'App Store. Scanne le QR code, ou clique sur le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "29-revisiondujour",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"*5 minutes*",
+"le matin.",
+"C'est tout."
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Cinq minutes le matin. C'est tout ce qu'il te faut."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"home"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Chaque jour, CardCraft regroupe pour toi toutes les cartes à revoir, dans un seul bouton : révision du jour."
+}
+]
+},
+{
+"v": {
+"k": "list",
+"title": "Ta routine",
+"items": [
+"Tu ouvres l'app",
+"Tu lances la révision du jour",
+"Tu fermes. Fini."
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu ouvres l'app."
+},
+{
+"l": "fr",
+"t": "Tu lances ta révision."
+},
+{
+"l": "fr",
+"t": "Tu fermes, et c'est fini."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"front",
+"back"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tu n'as rien à organiser, rien à choisir. Pendant que ton café refroidit, tu as déjà appris quelque chose."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "C'est CardCraft, gratuite sur l'App Store. Scanne le QR code juste ici, ou va voir le lien en description."
+}
+]
+}
+]
+},
+{
+"id": "30-toutsavoir",
+"scenes": [
+{
+"v": {
+"k": "hook",
+"lines": [
+"L'app de",
+"vocabulaire que",
+"*tu aurais voulu*",
+"avoir au lycée"
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "L'app de vocabulaire que tu aurais voulu avoir au lycée."
+}
+]
+},
+{
+"v": {
+"k": "num",
+"n": 6000,
+"label": "mots et phrases",
+"suffix": "+"
+},
+"segs": [
+{
+"l": "fr",
+"t": "Plus de six mille mots et phrases, déjà prêts, en six langues."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"front",
+"back"
+],
+[
+"quiz0",
+"quiz1"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Des cartes à retourner, un mode quiz, un mode dictée, et une voix pour chaque mot."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"create"
+],
+[
+"stats"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Tes propres cartes avec des images, des listes à coller, et toutes tes statistiques."
+}
+]
+},
+{
+"v": {
+"k": "phone",
+"s": [
+[
+"home"
+]
+]
+},
+"segs": [
+{
+"l": "fr",
+"t": "Et surtout, elle se souvient à ta place de ce que tu dois revoir."
+}
+]
+},
+{
+"v": {
+"k": "end"
+},
+"segs": [
+{
+"l": "fr",
+"t": "Télécharge CardCraft gratuitement sur l'App Store : le QR code est là, et le lien est en description."
+}
+]
+}
+]
+}
+]
